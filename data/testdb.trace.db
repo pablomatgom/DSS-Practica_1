@@ -1,0 +1,89 @@
+2026-10-07 19:45:33.120125+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: La columna "STOCK" debe estar incluida en la lista de GROUP BY
+Column "STOCK" must be in the GROUP BY list; SQL statement:
+SELECT CASE WHEN stock <= 0 THEN 'Agotado' WHEN stock <= 5 THEN 'Pocas unidades' ELSE 'En stock' END AS estado, COUNT(*) AS n, MIN(price) AS min_precio, MAX(price) AS max_precio FROM product GROUP BY 1 ORDER BY 1 [90016-240]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:644)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	at org.h2.message.DbException.get(DbException.java:223)
+	at org.h2.message.DbException.get(DbException.java:199)
+	at org.h2.expression.ExpressionColumn.updateAggregate(ExpressionColumn.java:266)
+	at org.h2.expression.condition.Comparison.updateAggregate(Comparison.java:539)
+	at org.h2.expression.OperationN.updateAggregate(OperationN.java:168)
+	at org.h2.expression.Alias.updateAggregate(Alias.java:74)
+	at org.h2.command.query.Select.updateAgg(Select.java:528)
+	at org.h2.command.query.Select.gatherGroup(Select.java:511)
+	at org.h2.command.query.Select.queryGroup(Select.java:477)
+	at org.h2.command.query.Select.queryWithoutCache(Select.java:868)
+	at org.h2.command.query.Query.queryWithoutCacheLazyCheck(Query.java:214)
+	at org.h2.command.query.Query.query(Query.java:548)
+	at org.h2.command.query.Query.query(Query.java:510)
+	at org.h2.command.CommandContainer.query(CommandContainer.java:222)
+	at org.h2.command.Command.executeQuery(Command.java:198)
+	at org.h2.jdbc.JdbcStatement.executeInternal(JdbcStatement.java:257)
+	at org.h2.jdbc.JdbcStatement.execute(JdbcStatement.java:231)
+	at org.h2.tools.Shell.execute(Shell.java:474)
+	at org.h2.tools.Shell.runTool(Shell.java:158)
+	at org.h2.tools.Shell.main(Shell.java:80)
+2026-10-09 19:24:31.389015+02:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+INSERT INTO product (id, name, price, stock) VALUES (4, 'Setas21', 20.0, 5) [42104-240]
+2026-10-09 19:24:31.400110+02:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+INSERT INTO product (id, name, price, stock) VALUES (34, 'Taza de cerámica', 7.5, 25) [42104-240]
+2026-10-09 19:24:31.400110+02:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+INSERT INTO product (id, name, price, stock) VALUES (35, 'Taza térmica', 15.9, 0) [42104-240]
+2026-10-09 19:24:31.401613+02:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+INSERT INTO product (id, name, price, stock) VALUES (36, 'Camiseta de algodón', 12.0, 40) [42104-240]
+2026-10-09 19:24:31.401613+02:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+INSERT INTO product (id, name, price, stock) VALUES (37, 'Camiseta técnica', 18.5, 3) [42104-240]
+2026-10-09 19:24:31.403159+02:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+INSERT INTO product (id, name, price, stock) VALUES (38, 'Sudadera con capucha', 34.99, 15) [42104-240]
+2026-10-09 19:24:31.403159+02:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+INSERT INTO product (id, name, price, stock) VALUES (39, 'Gorra negra', 9.95, 0) [42104-240]
+2026-10-09 19:24:31.403159+02:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+INSERT INTO product (id, name, price, stock) VALUES (40, 'Mochila urbana', 42.0, 8) [42104-240]
+2026-10-09 19:24:31.403159+02:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+INSERT INTO product (id, name, price, stock) VALUES (41, 'Botella de acero', 14.5, 30) [42104-240]
+2026-10-09 19:24:31.403159+02:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+INSERT INTO product (id, name, price, stock) VALUES (42, 'Libreta A5', 4.25, 100) [42104-240]
+2026-10-09 19:24:31.403159+02:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+INSERT INTO product (id, name, price, stock) VALUES (43, 'Bolígrafo premium', 6.8, 5) [42104-240]
+2026-10-09 19:24:31.403159+02:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+INSERT INTO product (id, name, price, stock) VALUES (44, 'Lámpara de escritorio', 29.9, 12) [42104-240]
+2026-10-09 19:24:31.403159+02:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+INSERT INTO product (id, name, price, stock) VALUES (45, 'Auriculares inalámbricos', 59.0, 4) [42104-240]
+2026-10-09 19:24:31.403159+02:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+INSERT INTO product (id, name, price, stock) VALUES (46, 'Teclado mecánico', 79.9, 7) [42104-240]
+2026-10-09 19:24:31.403159+02:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+INSERT INTO product (id, name, price, stock) VALUES (47, 'Ratón ergonómico', 24.5, 0) [42104-240]
+2026-10-09 19:24:31.403159+02:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+INSERT INTO product (id, name, price, stock) VALUES (48, 'Cargador USB-C', 19.9, 50) [42104-240]
+2026-10-09 19:24:31.403159+02:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+INSERT INTO product (id, name, price, stock) VALUES (49, 'Cable HDMI 2 m', 8.5, 2) [42104-240]
+2026-10-09 19:24:31.403159+02:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+INSERT INTO product (id, name, price, stock) VALUES (50, 'Soporte para portátil', 27.0, 9) [42104-240]
+2026-10-09 19:24:31.403159+02:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+INSERT INTO product (id, name, price, stock) VALUES (51, 'Silla de oficina', 149.0, 6) [42104-240]
+2026-10-09 19:24:31.403159+02:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+INSERT INTO product (id, name, price, stock) VALUES (52, 'Escritorio regulable', 189.0, 1) [42104-240]
+2026-10-09 19:25:16.091449+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PRODUCT" not found (this database is empty); SQL statement:
+select p1_0.id,p1_0.name,p1_0.price,p1_0.stock from product p1_0 order by p1_0.id [42104-240]

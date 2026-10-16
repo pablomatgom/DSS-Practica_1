@@ -12,7 +12,7 @@ import org.springframework.security.provisioning.InMemoryUserDetailsManager;
 import org.springframework.security.web.SecurityFilterChain;
 
 @Configuration
-@EnableWebSecurity //(debug = true)
+@EnableWebSecurity (debug = true)
 public class SecurityConfig {
 
     @Bean
