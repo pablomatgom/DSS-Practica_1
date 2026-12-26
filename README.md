@@ -98,7 +98,7 @@ al formulario de login) y con un rol insuficiente `403`. Los errores llevan un J
 ## Funcionalidades
 
 ### Catálogo y stock
-- Alta, edición y baja de productos con **nombre, precio y stock**.
+- Alta, edición y baja de productos con **nombre, precio, stock** y una **imagen** opcional, que es la URL de una foto.
 - Insignia de disponibilidad: **Agotado** (0), **Pocas unidades** (1 a 5) y **En stock** (más de 5).
 - Los botones de gestión solo se muestran a quien tiene el rol necesario (la seguridad real está en el servidor).
 
@@ -127,11 +127,12 @@ y un mensaje distinto si el catálogo está vacío o si ningún producto coincid
 `GET /admin/export` descarga **`products.sql`** con un `INSERT` por producto:
 
 ```sql
-INSERT INTO product (id, name, price, stock) VALUES (1, 'Taza de cerámica', 7.5, 25);
-INSERT INTO product (id, name, price, stock) VALUES (2, 'O''Brien', 49.9, 3);
+INSERT INTO product (id, name, price, stock, image_url) VALUES (1, 'Taza de cerámica', 7.5, 25, 'https://...');
+INSERT INTO product (id, name, price, stock, image_url) VALUES (2, 'O''Brien', 49.9, 3, NULL);
 ```
 
-Las comillas simples se duplican, los decimales llevan punto y el archivo va en UTF-8.
+Las comillas simples se duplican, los decimales llevan punto, la imagen vale `NULL` si el producto no tiene y el
+archivo va en UTF-8.
 
 ## Base de datos
 
