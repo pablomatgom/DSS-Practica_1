@@ -41,6 +41,13 @@
                                 <div class="form-text">Unidades que quedan para la venta.</div>
                             </div>
 
+                            <div class="mb-4">
+                                <label for="imageUrl" class="form-label">URL de la imagen (opcional)</label>
+                                <input type="url" th:field="*{imageUrl}" maxlength="500"
+                                       class="form-control" placeholder="https://...">
+                                <div class="form-text">La muestra la app Android en el catálogo.</div>
+                            </div>
+
                             <div class="d-flex justify-content-between">
                                 <a th:href="@{/products}" class="btn btn-outline-secondary">
                                     <i class="bi bi-arrow-left"></i> Cancelar

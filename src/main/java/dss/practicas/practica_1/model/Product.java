@@ -1,5 +1,6 @@
 package dss.practicas.practica_1.model;
 
+import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
@@ -14,6 +15,10 @@ public class Product {
     private double price;
 
     private int stock;
+
+    // Dirección de la imagen del producto, opcional. Se guarda la URL y no el archivo
+    @Column(length = 500)
+    private String imageUrl;
 
     public Product() {
     }
@@ -54,5 +59,13 @@ public class Product {
 
     public void setStock(int stock) {
         this.stock = stock;
+    }
+
+    public String getImageUrl() {
+        return imageUrl;
+    }
+
+    public void setImageUrl(String imageUrl) {
+        this.imageUrl = imageUrl;
     }
 }
