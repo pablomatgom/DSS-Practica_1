@@ -25,11 +25,17 @@ public class DatabaseExportService {
                 ? "NULL"
                 : "'" + product.getName().replace("'", "''") + "'";
 
-            sql.append("INSERT INTO product (id, name, price, stock) VALUES (")
+            // La imagen es opcional, y sin ella se exporta NULL
+            String imageUrl = product.getImageUrl() == null || product.getImageUrl().isBlank()
+                ? "NULL"
+                : "'" + product.getImageUrl().replace("'", "''") + "'";
+
+            sql.append("INSERT INTO product (id, name, price, stock, image_url) VALUES (")
                 .append(product.getId()).append(", ")
                 .append(name).append(", ")
                 .append(product.getPrice()).append(", ")
-                .append(product.getStock())
+                .append(product.getStock()).append(", ")
+                .append(imageUrl)
                 .append(");\n");
     }
 
